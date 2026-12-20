@@ -1,3 +1,8 @@
+# 🛑 PROJEKT EINGESTELLT / ARCHIVIERT (Stand: 20.12.2026)
+
+Dieses Projekt wurde bewusst beendet und eingefroren. Es findet keine Weiterentwicklung, Wartung oder Fehlerbehebung mehr statt.
+Verwende Code mit Vorsicht.
+
 # VEIN Server Scripts
 
 ![Shell](https://img.shields.io/badge/language-shell-000000)
